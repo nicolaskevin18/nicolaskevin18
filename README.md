@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/nicolaskevin18/nicolaskevin18/main/assets/header.svg" width="100%" alt="Nicolas Haro — Desarrollador Web Full Stack Jr." />
+<img src="https://raw.githubusercontent.com/nicolaskevin18/nicolaskevin18/main/assets/header-v2.svg" width="100%" alt="Nicolas Haro — Desarrollador Web Full Stack Jr." />
 
 <div align="center">
 
@@ -57,6 +57,6 @@ Estética, creatividad, marketing e ingeniería aplicados a un mismo objetivo.
 
 **Disponible para proyectos de desarrollo web y colaboraciones profesionales.**
 
-<img src="https://raw.githubusercontent.com/nicolaskevin18/nicolaskevin18/main/assets/footer.svg" width="100%" alt="" />
+<img src="https://raw.githubusercontent.com/nicolaskevin18/nicolaskevin18/main/assets/footer-v2.svg" width="100%" alt="" />
 
 </div>
