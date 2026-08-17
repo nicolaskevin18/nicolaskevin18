@@ -1,10 +1,6 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:0d9488,100:22d3ee&height=150&section=header" width="100%" />
+<img src="https://raw.githubusercontent.com/nicolaskevin18/nicolaskevin18/main/assets/header.svg" width="100%" alt="Nicolas Haro — Desarrollador Web Full Stack Jr." />
 
 <div align="center">
-
-# Nicolas Haro
-
-### Desarrollador Web Full Stack Jr.
 
 `PHP 8` · `JavaScript` · `CSS moderno` · `Figma` · `SEO técnico`
 
@@ -61,6 +57,6 @@ Estética, creatividad, marketing e ingeniería aplicados a un mismo objetivo.
 
 **Disponible para proyectos de desarrollo web y colaboraciones profesionales.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,45:0d9488,100:0f172a&height=110&section=footer" width="100%" />
+<img src="https://raw.githubusercontent.com/nicolaskevin18/nicolaskevin18/main/assets/footer.svg" width="100%" alt="" />
 
 </div>
