@@ -32,7 +32,8 @@ $ idiomas
 español (nativo) · inglés (B1)
 
 $ manía
-que la tipografía, el espaciado y el contraste estén bien. siempre.
+que se vea bien, que comunique y que funcione.
+estética, creatividad, marketing e ingeniería en la misma pieza.
 ```
 
 ---
@@ -42,7 +43,7 @@ que la tipografía, el espaciado y el contraste estén bien. siempre.
 > **Diseño, escribo y publico el sitio completo.** No entrego mitades.
 
 - 🏗️ **Arquitectura propia en PHP 8** — plantillas por componentes, configuración separada del contenido, sin frameworks pesados cuando el proyecto pide velocidad.
-- 🎨 **Front-end con sistema de tokens** — color, espaciado y tipografía como variables. Tema claro/oscuro y responsive de verdad.
+- 🎨 **Interfaces con criterio visual** — jerarquía, tipografía y color pensados desde el diseño, no improvisados. Tema claro/oscuro y responsive de verdad.
 - 🌍 **Bilingüe y encontrable** — ES/EN con el contenido fuera del código, más SEO técnico: canonical, Open Graph, sitemap, marcado semántico.
 - 🚀 **Del editor al servidor** — deploy por SSH/SFTP en Linux, verificación en vivo y caché invalidada sola.
 
