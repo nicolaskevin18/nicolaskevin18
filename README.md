@@ -1,8 +1,14 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:0d9488,100:22d3ee&height=170&section=header&text=Nicolas%20Haro&fontSize=46&fontColor=ffffff&fontAlignY=34&desc=Desarrollador%20Web%20Full%20Stack%20Jr.&descAlignY=54&descSize=17" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,55:0d9488,100:22d3ee&height=150&section=header" width="100%" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&pause=900&color=0D9488&center=true&vCenter=true&width=580&lines=PHP+8+%C2%B7+JavaScript+%C2%B7+CSS+moderno;Sitios+biling%C3%BCes%2C+r%C3%A1pidos+y+accesibles;De+Figma+a+producci%C3%B3n%2C+sin+atajos)](https://nicolas.tstsolutionsec.com/)
+# Nicolas Haro
+
+### Desarrollador Web Full Stack Jr.
+
+`PHP 8` · `JavaScript` · `CSS moderno` · `Figma` · `SEO técnico`
+
+**De Figma a producción, sin atajos.**
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-0d9488?style=for-the-badge&logo=firefox&logoColor=white)](https://nicolas.tstsolutionsec.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolas-kevin-haro-torres-0a2663412/)
